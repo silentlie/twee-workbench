@@ -2,6 +2,18 @@
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
+## Deployment
+
+This project deploys to GitHub Pages through GitHub Actions.
+
+Required GitHub repository setting:
+
+```text
+Settings -> Pages -> Build and deployment -> Source: GitHub Actions
+```
+
+The workflow in `.github/workflows/deploy-pages.yml` runs format, typecheck, lint, and build checks for pull requests and pushes to `main`. Pushes to `main` also upload `dist/` and deploy it to GitHub Pages.
+
 Currently, two official plugins are available:
 
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
